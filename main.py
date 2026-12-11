@@ -6,6 +6,7 @@ import os
 # Session expired, the login ate the paragraph.
 # The margins surviving carries the sting after the code.
 # The last informative word stays margins with nothing after it.
+# The reader who just lost work at the login supplies the wince.
 
 
 def notice_text() -> str:
