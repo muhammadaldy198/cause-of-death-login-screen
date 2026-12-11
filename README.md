@@ -1,13 +1,13 @@
-# login-ate-paragraph
+# cause-of-death-login-screen
 
 [![make.fun · u-azazex-your-session-has-expired-the-one-line-6bbcc24e](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
-[![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/muhammadaldy198/login-ate-paragraph/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
-[![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/muhammadaldy198/login-ate-paragraph/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+[![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/muhammadaldy198/cause-of-death-login-screen/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+[![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/muhammadaldy198/cause-of-death-login-screen/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
 This repository holds a small Python program for the Your Session Has Expired bounty on make.fun.
 Running it writes exactly one line to /output/entry.txt.
-That line keeps the expired-session code, then shows the login eating the paragraph.
-The margins survive, and the last word is margins, with nothing after it.
+That line keeps the expired-session code, then certifies the death.
+The login screen is named last, with nothing after it.
 
 ## Run it
 

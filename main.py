@@ -1,28 +1,23 @@
 # SPDX-License-Identifier: MIT
-"""Login-ate-paragraph notice writer for the expired-session bounty."""
+"""Cause-of-death notice writer for the expired-session bounty."""
 
 import os
 
-# Session expired, the login ate the paragraph.
-# The margins surviving carries the sting after the code.
-# The last informative word stays margins with nothing after it.
-# The reader who just lost work at the login supplies the wince.
-#
-# Read aloud it stops on the surviving edge, not on the loss:
-# the loss is named first, the small remainder lands last.
+# Session expired, the paragraph is certified dead by the login screen.
+# A coroner's short line carries the sting after the code.
+# The final word stays screen with nothing after it.
+# Read aloud it stops on screen, not on death:
+# the death is certified first, the killer lands last.
 
 
 def notice_text() -> str:
     words = [
         "SESSION_EXPIRED:",
-        "the",
+        "cause",
+        "of",
+        "death:",
         "login",
-        "ate",
-        "your",
-        "paragraph,",
-        "spared",
-        "the",
-        "margins.",
+        "screen.",
     ]
     return " ".join(words)
 
