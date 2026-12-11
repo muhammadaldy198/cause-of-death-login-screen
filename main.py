@@ -7,6 +7,9 @@ import os
 # The margins surviving carries the sting after the code.
 # The last informative word stays margins with nothing after it.
 # The reader who just lost work at the login supplies the wince.
+#
+# Read aloud it stops on the surviving edge, not on the loss:
+# the loss is named first, the small remainder lands last.
 
 
 def notice_text() -> str:
